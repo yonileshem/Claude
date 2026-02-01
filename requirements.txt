@@ -1,0 +1,6 @@
+# Financial Message Organizer
+# No external dependencies required - uses Python standard library only
+
+# Optional dependencies for enhanced functionality:
+# python-dateutil>=2.8.0  # Better date parsing
+# rapidfuzz>=3.0.0        # Faster fuzzy matching for duplicate detection

@@ -1,0 +1,39 @@
+source: Stocks Channel
+timestamp: 2024-01-04 08:00
+message: Good morning traders! Pre-market movers: $RIVN +5% on delivery numbers, $LCID -3% on recall news
+
+source: Crypto Alerts
+timestamp: 2024-01-04 08:30
+message: BTC whale alert: 5000 BTC moved from Binance to cold storage. Bullish signal?
+
+source: Options Flow
+timestamp: 2024-01-04 09:00
+message: Massive $AAPL put buying detected - 50,000 contracts at $185 strike exp Jan 19. Hedging or bearish bet?
+
+source: Market News
+timestamp: 2024-01-04 09:30
+message: FOMC minutes released: Most members see rate cuts appropriate in 2024 if inflation continues to moderate
+
+source: Earnings Watch
+timestamp: 2024-01-04 10:00
+message: $JPM reports tomorrow before open. Street expects EPS $3.62, revenue $39.5B. Watch NII guidance closely
+
+source: Sector Update
+timestamp: 2024-01-04 10:30
+message: Biotech rally continues - $XBI up 4%. FDA decision on $MRNA cancer vaccine expected next week
+
+source: Breaking News
+timestamp: 2024-01-04 11:00
+message: URGENT: Boeing 737 MAX grounding expands globally. $BA halted, last trade -10%
+
+source: Commodities
+timestamp: 2024-01-04 11:30
+message: Natural gas crashes 8% on mild winter forecast. $BOIL getting crushed
+
+source: Crypto Update
+timestamp: 2024-01-04 12:00
+message: Spot Bitcoin ETF approval imminent according to sources. $GBTC premium narrows to -5%
+
+source: Technical Analysis
+timestamp: 2024-01-04 12:30
+message: $QQQ golden cross forming on daily chart. Last time this happened we rallied 15% in 2 months

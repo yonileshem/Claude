@@ -1,0 +1,104 @@
+{
+  "messages": [
+    {
+      "content": "BREAKING: $TSLA surges 15% after announcing record Q4 deliveries, beating analyst estimates by 20%",
+      "source": "Bloomberg",
+      "timestamp": "2024-01-02T09:30:00Z"
+    },
+    {
+      "content": "$AAPL upgraded to Buy from Hold at Goldman Sachs, price target raised to $220 from $180",
+      "source": "CNBC",
+      "timestamp": "2024-01-02T10:15:00Z"
+    },
+    {
+      "content": "Fed Chair Powell hints at possible rate cuts in H1 2024, markets rally on dovish comments",
+      "source": "Reuters",
+      "timestamp": "2024-01-02T14:00:00Z"
+    },
+    {
+      "content": "Bitcoin breaks $50,000 resistance level, up 8% in 24 hours. ETH following with 6% gains",
+      "source": "CoinDesk",
+      "timestamp": "2024-01-02T11:30:00Z"
+    },
+    {
+      "content": "$NVDA hits all-time high of $520, market cap surpasses $1.2 trillion on AI chip demand",
+      "source": "MarketWatch",
+      "timestamp": "2024-01-02T15:45:00Z"
+    },
+    {
+      "content": "Unusual options activity detected in $AMD - large call sweeps at $180 strike expiring next Friday",
+      "source": "Unusual Whales",
+      "timestamp": "2024-01-02T12:00:00Z"
+    },
+    {
+      "content": "JUST IN: Microsoft CEO insider buy - purchased 50,000 shares worth $18.5M",
+      "source": "SEC Filings",
+      "timestamp": "2024-01-02T16:30:00Z"
+    },
+    {
+      "content": "$META earnings preview: Analysts expect EPS of $4.82, revenue of $38.5B. Report after close tomorrow",
+      "source": "Seeking Alpha",
+      "timestamp": "2024-01-02T13:00:00Z"
+    },
+    {
+      "content": "Oil prices spike 5% as OPEC+ signals deeper production cuts, WTI crude at $78/barrel",
+      "source": "Reuters",
+      "timestamp": "2024-01-02T08:00:00Z"
+    },
+    {
+      "content": "Gold rallies to $2,080/oz, hitting 6-month high amid geopolitical tensions",
+      "source": "Bloomberg",
+      "timestamp": "2024-01-02T09:00:00Z"
+    },
+    {
+      "content": "$COIN drops 8% after SEC announces investigation into staking services",
+      "source": "The Block",
+      "timestamp": "2024-01-02T10:45:00Z"
+    },
+    {
+      "content": "Solana ($SOL) jumps 12% as network activity hits record levels, TVL surpasses $1B",
+      "source": "CryptoNews",
+      "timestamp": "2024-01-02T14:30:00Z"
+    },
+    {
+      "content": "$BA trading halted due to volatility, shares down 12% on safety concerns",
+      "source": "CNBC",
+      "timestamp": "2024-01-02T11:00:00Z"
+    },
+    {
+      "content": "IPO Alert: Reddit files for public offering, expected to price at $30-35 range",
+      "source": "Renaissance Capital",
+      "timestamp": "2024-01-02T17:00:00Z"
+    },
+    {
+      "content": "EUR/USD drops below 1.08 as ECB signals patience on rate cuts despite inflation slowdown",
+      "source": "FXStreet",
+      "timestamp": "2024-01-02T07:30:00Z"
+    },
+    {
+      "content": "Jobs report preview: Economists forecast 180K new jobs, unemployment steady at 3.7%",
+      "source": "WSJ",
+      "timestamp": "2024-01-02T06:00:00Z"
+    },
+    {
+      "content": "$GME up 25% on renewed retail interest, short interest at 20% of float",
+      "source": "StockTwits",
+      "timestamp": "2024-01-02T10:30:00Z"
+    },
+    {
+      "content": "Copper futures rally 4% on China stimulus hopes, best day in 3 months",
+      "source": "Bloomberg",
+      "timestamp": "2024-01-02T08:30:00Z"
+    },
+    {
+      "content": "$AMZN announces $10B share buyback program, stock up 3% in after-hours",
+      "source": "MarketWatch",
+      "timestamp": "2024-01-02T18:00:00Z"
+    },
+    {
+      "content": "Reminder: Market closed Monday for MLK Day, options expiring Friday",
+      "source": "TradingView",
+      "timestamp": "2024-01-02T07:00:00Z"
+    }
+  ]
+}
